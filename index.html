@@ -96,7 +96,7 @@ function showCart(){
  let total=cart.reduce((s,x)=>s+products.find(p=>p.id===x.id).price*x.qty,0);
  let detail="Halo MUTUAL SHOP ID, saya ingin pesan:\\n"+lines.join("\\n")+"\\nTotal sementara: "+rupiah(total)+"\\nMohon info stok dan ongkir.";
  // Ganti nomor di bawah dengan nomor WhatsApp toko dalam format internasional, tanpa tanda +.
- const nomorToko="628xxxxxxxxxx";
+ const nomorToko="6285821855281";
  if(nomorToko.includes("x")){alert("Keranjang berisi:\\n"+lines.join("\\n")+"\\nTotal: "+rupiah(total)+"\\n\\nPemilik toko: ganti nomor WhatsApp pada kode website terlebih dahulu.");return}
  window.open("https://wa.me/"+nomorToko+"?text="+encodeURIComponent(detail),"_blank");
 }
